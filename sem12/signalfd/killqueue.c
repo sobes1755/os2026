@@ -37,7 +37,7 @@ main(int argc, char *argv[])
         bye("Sigqueue failed");
     }
 
-    printf("Process %d sent signal:\n\tpid = %d, sig = %d, sival_int = %d.\n",
+    printf("Process %d sent signal: pid = %d, sig = %d, sival_int = %d.\n",
         getpid(), pid, sig, value);
 
     return EXIT_SUCCESS;

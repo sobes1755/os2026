@@ -61,7 +61,7 @@ main(int argc, char *argv[])
             bye("Read failed");
         }
 
-        printf("Process %d caught signal:\n\tssi_signo = %d (\'%s\'),\n\tssi_code = %d (",
+        printf("Process %d caught signal: ssi_signo = %d (\'%s\'), ssi_code = %d (",
             getpid(), s.ssi_signo, strsignal(s.ssi_signo), s.ssi_code);
 
         switch (s.ssi_code) {
@@ -91,7 +91,7 @@ main(int argc, char *argv[])
             break;
         }
 
-        printf("),\n\tssi_pid = %d, ssi_uid = %d,\n\tssi_int = %d, ssi_ptr = %p.\n",
+        printf("), ssi_pid = %d, ssi_uid = %d, ssi_int = %d, ssi_ptr = %p.\n",
             s.ssi_pid, s.ssi_uid, s.ssi_int, (void *) s.ssi_ptr);
 
     }
